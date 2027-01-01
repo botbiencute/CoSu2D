@@ -2,7 +2,7 @@
 
 ## Tổng quan trò chơi
 
-Game nhập vai tu luyện cổ sư 2D đi ngang. Gameplay dễ hiểu, dễ tiếp cận.
+CoSu2D là game nhập vai tu luyện cổ sư 2D đi ngang, Online ngay từ đầu. Gameplay dễ hiểu, dễ tiếp cận.
 
 ## Bối cảnh thế giới
 
@@ -86,7 +86,13 @@ Chưa thiết kế
 
 ## Định hướng multiplayer
 
-Chưa thiết kế
+Theo [ADR-001](Docs/10-Decisions/ADR-001.md), game dùng mô hình Client và Server. Ưu tiên phát triển Server Admin để kiểm thử trước khi phát triển và triển khai các máy chủ chính thức như Server 1 và Server 2.
+
+- Ban đầu có một tài khoản Admin và nhân vật Admin để kiểm thử chức năng game. Sau này có thể cấp quyền kiểm thử cho thêm tài khoản.
+- Chỉ người được phép mới được truy cập Server Admin. Mục tiêu ban đầu là giới hạn truy cập ở máy tính chính.
+- Danh sách máy chủ của người chơi thông thường không hiển thị Server Admin.
+
+Chưa thiết kế chi tiết cách người chơi tương tác với nhau. Xem [mục lục thiết kế](Docs/01-GameDesign/README.md) khi cần tra cứu từng hệ thống.
 
 ## Phạm vi bản thử nghiệm đầu tiên
 
