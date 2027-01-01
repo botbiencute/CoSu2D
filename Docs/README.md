@@ -23,6 +23,7 @@
 | [10-Decisions](10-Decisions/README.md) | Quyết định thiết kế và kỹ thuật |
 | [11-Handover](11-Handover/README.md) | Bàn giao dự án |
 | [12-Changelog](12-Changelog/README.md) | Lịch sử phiên bản |
+| [13-ReferenceResearch](13-ReferenceResearch/README.md) | Nghiên cứu sản phẩm tham khảo |
 
 ## Cách duy trì
 

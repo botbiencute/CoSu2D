@@ -2,7 +2,7 @@
 
 ## Trạng thái hiện tại
 
-Cập nhật 2027-01-01. Đã ghi nhận quyết định bước 9.1 và hoàn thành cấu trúc tài liệu. Chưa triển khai gameplay, Server Admin hoặc cơ sở dữ liệu.
+Cập nhật 2027-01-01. Đã ghi nhận kết quả nghiên cứu DragonBoy250 PC. Các hướng nghiên cứu vẫn ở trạng thái `Proposed`. Chưa triển khai gameplay, Server Admin hoặc cơ sở dữ liệu.
 
 ## Công việc đã hoàn thành
 
@@ -10,7 +10,8 @@ Cập nhật 2027-01-01. Đã ghi nhận quyết định bước 9.1 và hoàn t
 - Cài đặt Codex và Claude Code.
 - Tạo dự án Unity từ mẫu Universal 2D.
 - Khởi tạo Git, cấu hình `.gitignore` và đưa dự án lên GitHub ở chế độ riêng tư.
-- Tạo 5 tài liệu gốc dùng chung cho Codex và Claude Code. Bổ sung [mục lục với 13 nhóm tài liệu](Docs/README.md) và [ADR-001](Docs/10-Decisions/ADR-001.md).
+- Tạo 5 tài liệu gốc dùng chung cho Codex và Claude Code, [mục lục với 14 nhóm tài liệu](Docs/README.md) và [ADR-001](Docs/10-Decisions/ADR-001.md) cho quyết định bước 9.1.
+- Ghi nhận kết quả phân tích tĩnh DragonBoy250 PC do người dùng cung cấp, tách riêng quan sát, giả thuyết và các thông tin chưa thể xác định.
 
 ## Công việc đang thực hiện
 
@@ -18,7 +19,7 @@ Không có công việc đang làm dở.
 
 ## Công việc tiếp theo
 
-Tiếp tục thảo luận thiết kế game với người dùng. Đề xuất làm rõ phạm vi kiểm thử đầu tiên trên Server Admin và yêu cầu truy cập từ máy tính chính trước khi chọn giải pháp kỹ thuật.
+Cùng người dùng lựa chọn công nghệ cho Game Server và Server Manager.
 
 ## Các quyết định đã thống nhất
 
@@ -30,18 +31,18 @@ Tiếp tục thảo luận thiết kế game với người dùng. Đề xuất 
 
 ## Chưa quyết định
 
-- Công nghệ Server, framework mạng, cơ sở dữ liệu, giao thức, cách khởi động Server và kiến trúc triển khai chính thức.
+- Công nghệ cho Game Server và Server Manager, framework mạng, cơ sở dữ liệu, giao thức, cách khởi động Server và kiến trúc triển khai chính thức.
 - Cách giới hạn truy cập Server Admin, phân quyền chi tiết và chức năng GM.
 - Cốt truyện và thiết kế chi tiết các hệ thống gameplay.
 
 ## File đã thay đổi gần nhất
 
-- Đã sửa [AGENTS.md](AGENTS.md), [PROJECT.md](PROJECT.md), [GAME_DESIGN.md](GAME_DESIGN.md) và [PROGRESS.md](PROGRESS.md).
-- Đã tạo [Docs/README.md](Docs/README.md), 13 file README của từng nhóm và [ADR-001](Docs/10-Decisions/ADR-001.md).
+- Đã tạo [mục lục nghiên cứu](Docs/13-ReferenceResearch/README.md) và [báo cáo DragonBoy250 PC](Docs/13-ReferenceResearch/DragonBoy-PC-Analysis.md).
+- Đã sửa [Docs/README.md](Docs/README.md) và [PROGRESS.md](PROGRESS.md).
 
 ## Kiểm tra và lỗi chưa giải quyết
 
-- Đã kiểm tra UTF-8, liên kết nội bộ, cấu trúc thư mục và tính nhất quán của quyết định Online. Không phát hiện lỗi tài liệu.
+- Đã kiểm tra UTF-8, liên kết nội bộ và nội dung báo cáo theo dữ liệu người dùng cung cấp. Chưa phân tích lại bản game tham khảo.
 - Chưa kiểm thử gameplay trong Unity, kết nối hoặc quyền truy cập Server Admin.
 
 ## Hướng dẫn tiếp quản cho AI tiếp theo
