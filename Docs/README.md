@@ -3,7 +3,7 @@
 ## Bắt đầu tiếp quản
 
 1. Đọc [quy tắc làm việc](../AGENTS.md), [thông tin dự án](../PROJECT.md) và [tiến độ hiện tại](../PROGRESS.md).
-2. Xem phần liên quan trong [thiết kế game](../GAME_DESIGN.md). Với định hướng Online và Server Admin, đọc [ADR-001](10-Decisions/ADR-001.md).
+2. Xem phần liên quan trong [thiết kế game](../GAME_DESIGN.md). Tra [ADR-001](10-Decisions/ADR-001.md) về định hướng Online và Server Admin, [ADR-003](10-Decisions/ADR-003.md) về Game Server hoặc [ADR-004](10-Decisions/ADR-004.md) về Server Manager.
 3. Chọn nhóm bên dưới theo nhiệm vụ. Mỗi nhóm có mục lục riêng, chỉ đọc phần cần dùng.
 
 ## Tra cứu theo công việc

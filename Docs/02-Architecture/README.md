@@ -1,6 +1,10 @@
 # Kiến trúc tổng thể
 
-Giải thích cách các phần của hệ thống phối hợp và phụ thuộc nhau. Định hướng hiện tại nằm trong [ADR-001](../10-Decisions/ADR-001.md).
+Giải thích cách các phần của hệ thống phối hợp và phụ thuộc nhau.
+
+- [ADR-001](../10-Decisions/ADR-001.md) — Mô hình Client và Server.
+- [ADR-003](../10-Decisions/ADR-003.md) — Công nghệ Game Server đã duyệt và cách chia thành phần đang đề xuất.
+- [ADR-004](../10-Decisions/ADR-004.md) — Kiến trúc MVVM của Server Manager và yêu cầu giữ Game Server độc lập với WPF.
 
 ## Nội dung lưu tại đây
 

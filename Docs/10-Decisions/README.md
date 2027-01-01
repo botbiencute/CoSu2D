@@ -13,5 +13,7 @@ Lập ADR khi có quyết định kiến trúc quan trọng. Khi thay thế quy�
 ## Quyết định đã ghi nhận
 
 - [ADR-001 — Phát triển Online ngay từ đầu, ưu tiên Server Admin](ADR-001.md) — Approved.
+- [ADR-003 — Chọn C# và .NET 10 LTS cho Game Server](ADR-003.md) — Approved về công nghệ. Cách chia bốn thành phần vẫn là Proposed.
+- [ADR-004 — Chọn WPF và MVVM cho Server Manager](ADR-004.md) — Approved. Ứng dụng dùng C# và .NET 10 LTS trên Windows.
 
 [Trở về mục lục tài liệu](../README.md)

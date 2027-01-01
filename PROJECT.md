@@ -4,7 +4,9 @@
 
 - Game nhập vai tu luyện cổ sư 2D, góc nhìn đi ngang (side-scrolling).
 - Client dùng Unity 6.7 LTS (6000.7.1f1), mẫu Universal 2D và ngôn ngữ C#.
-- Phát triển trước cho Windows PC, hướng tới Android và iOS sau này.
+- Game Server dùng C# và .NET 10 LTS, chạy độc lập với Unity Engine. Ưu tiên C# xuyên suốt hệ thống.
+- Server Manager dùng C# và .NET 10 LTS trên Windows. Giao diện WPF theo kiến trúc MVVM, mở rộng theo từng module và hướng tới quản lý nhiều Server. Game Server không phụ thuộc vào WPF.
+- Phát triển ban đầu trên Windows. Client ưu tiên Windows PC, hướng tới Android và iOS. Game Server hướng tới triển khai trên Linux sau này.
 - Máy phát triển dùng Intel Core i5 dòng U thế hệ 8, RAM 16 GB.
 - Mục tiêu là có bản thử nghiệm chơi được trong khoảng 1 tháng.
 
@@ -22,4 +24,4 @@
 - Chỉ người được phép mới được truy cập. Mục tiêu ban đầu là chỉ máy tính chính truy cập được. Server Admin không xuất hiện trong danh sách máy chủ của người chơi thông thường.
 - Các máy chủ chính thức như Server 1 và Server 2 sẽ được phát triển và triển khai sau.
 
-Xem [ADR-001](Docs/10-Decisions/ADR-001.md) để biết lý do và những lựa chọn kỹ thuật còn mở. Cập nhật [tài liệu](Docs/README.md) theo từng giai đoạn, cùng với tiến độ phát triển chức năng.
+Xem [ADR-001](Docs/10-Decisions/ADR-001.md) về lý do ưu tiên Server Admin, [ADR-003](Docs/10-Decisions/ADR-003.md) về công nghệ Game Server và [ADR-004](Docs/10-Decisions/ADR-004.md) về Server Manager. Cách chia hệ thống thành bốn thành phần vẫn là đề xuất. Cập nhật [tài liệu](Docs/README.md) theo từng giai đoạn, cùng với tiến độ phát triển chức năng.
