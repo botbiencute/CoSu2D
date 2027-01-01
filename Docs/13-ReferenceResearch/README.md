@@ -10,7 +10,7 @@ Nhóm này lưu kết quả quan sát, giới hạn của từng phương pháp 
 
 - Ghi rõ nguồn, phiên bản và phương pháp phân tích. Tách kết quả quan sát khỏi giả thuyết và các vấn đề chưa thể xác định.
 - Không sao chép mã nguồn hoặc tài nguyên của game khác. Không đưa file game tham khảo vào Git.
-- Không mặc định áp dụng kiến trúc tham khảo vào CoSu2D. Ưu tiên phương án phù hợp với Unity 6.7 LTS và [mục tiêu dự án](../../PROJECT.md).
+- Không mặc định áp dụng kiến trúc tham khảo vào CoChanNhan2D. Ưu tiên phương án phù hợp với Unity 6.7 LTS và [mục tiêu dự án](../../PROJECT.md).
 - Mọi đề xuất chưa được chủ dự án chấp thuận đều mang trạng thái `Proposed`. Khi có quyết định kiến trúc quan trọng, ghi nhận trong [ADR](../10-Decisions/README.md) theo [quy tắc chung](../../AGENTS.md).
 
 ## Khi nào cần tạo hoặc cập nhật

@@ -26,6 +26,14 @@
 - Không tự ý cài package, thay đổi cấu hình quan trọng, xóa tài nguyên hoặc ghi đè công việc của AI khác.
 - Không tự động commit, push hoặc reset Git.
 
+## Quy tắc cho repository Public
+
+- Không tự thay đổi trạng thái Public của repository.
+- Không commit thông tin đăng nhập cơ sở dữ liệu, mật khẩu, API key, token hoặc khóa bí mật.
+- Không commit file dữ liệu người chơi hoặc bản sao lưu cơ sở dữ liệu thực tế.
+- Dùng cấu hình mẫu không chứa bí mật hoặc dữ liệu thật.
+- Trước khi đề xuất commit, kiểm tra danh sách file và nội dung thay đổi để phát hiện file nhạy cảm, kể cả file mới và file đã đưa vào vùng chờ commit.
+
 ## Quản lý tài liệu
 
 - Mỗi chức năng quan trọng phải có tài liệu tương ứng. Phát triển đến đâu, cập nhật đến đó.

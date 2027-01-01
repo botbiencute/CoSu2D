@@ -1,4 +1,7 @@
-# CoSu2D
+# CoChanNhan2D
+
+- Tên hiển thị tiếng Việt là **Cổ Chân Nhân 2D**.
+- Chủ dự án đã đổi tên từ `CoSu2D` thành `CoChanNhan2D` và chủ động đặt [repository GitHub](https://github.com/botbiencute/CoChanNhan2D) ở chế độ **Public**.
 
 ## Thông tin dự án
 
@@ -6,6 +9,7 @@
 - Client dùng Unity 6.7 LTS (6000.7.1f1), mẫu Universal 2D và ngôn ngữ C#.
 - Game Server dùng C# và .NET 10 LTS, chạy độc lập với Unity Engine. Ưu tiên C# xuyên suốt hệ thống.
 - Server Manager dùng C# và .NET 10 LTS trên Windows. Giao diện WPF theo kiến trúc MVVM, mở rộng theo từng module và hướng tới quản lý nhiều Server. Game Server không phụ thuộc vào WPF.
+- Hệ quản trị cơ sở dữ liệu chính thức là PostgreSQL theo [ADR-005](Docs/10-Decisions/ADR-005.md). Chưa chọn phiên bản hoặc ORM.
 - Phát triển ban đầu trên Windows. Client ưu tiên Windows PC, hướng tới Android và iOS. Game Server hướng tới triển khai trên Linux sau này.
 - Máy phát triển dùng Intel Core i5 dòng U thế hệ 8, RAM 16 GB.
 - Mục tiêu là có bản thử nghiệm chơi được trong khoảng 1 tháng.
@@ -19,7 +23,7 @@
 
 ## Định hướng Online
 
-- CoSu2D là game Online ngay từ đầu, theo mô hình Client và Server.
+- CoChanNhan2D là game Online ngay từ đầu, theo mô hình Client và Server.
 - Phát triển Server Admin trước để kiểm thử nội bộ bằng nhân vật Admin. Ban đầu chỉ có một tài khoản Admin, về sau có thể cấp quyền cho thêm tài khoản kiểm thử.
 - Chỉ người được phép mới được truy cập. Mục tiêu ban đầu là chỉ máy tính chính truy cập được. Server Admin không xuất hiện trong danh sách máy chủ của người chơi thông thường.
 - Các máy chủ chính thức như Server 1 và Server 2 sẽ được phát triển và triển khai sau.

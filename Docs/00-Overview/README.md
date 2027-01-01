@@ -1,6 +1,6 @@
 # Tổng quan và yêu cầu
 
-Xác định mục tiêu, phạm vi và yêu cầu của CoSu2D. Bắt đầu từ [PROJECT.md](../../PROJECT.md).
+Xác định mục tiêu, phạm vi và yêu cầu của CoChanNhan2D. Bắt đầu từ [PROJECT.md](../../PROJECT.md).
 
 ## Nội dung lưu tại đây
 

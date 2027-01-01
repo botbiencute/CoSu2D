@@ -2,7 +2,7 @@
 
 - Cập nhật ngày 2027-01-01.
 - Nguồn là kết quả phân tích tĩnh trước đó do người dùng cung cấp. Lần cập nhật này chỉ ghi nhận kết quả, chưa phân tích lại bản game.
-- Các hướng nghiên cứu có trạng thái **Proposed**. Chủ dự án chưa phê duyệt việc áp dụng chúng vào CoSu2D.
+- Các hướng nghiên cứu có trạng thái **Proposed**. Chủ dự án chưa phê duyệt việc áp dụng chúng vào CoChanNhan2D.
 
 ## 1. Kết quả quan sát đã xác nhận
 
@@ -22,7 +22,7 @@ Một Scene và dữ liệu bản đồ riêng chưa đủ để kết luận c�
 
 ## 2. Giả thuyết và hướng nghiên cứu — Proposed
 
-Các câu hỏi dưới đây cần được đánh giá theo [mục tiêu của CoSu2D](../../PROJECT.md) và [quy tắc nghiên cứu](README.md).
+Các câu hỏi dưới đây cần được đánh giá theo [mục tiêu của CoChanNhan2D](../../PROJECT.md) và [quy tắc nghiên cứu](README.md).
 
 | Chủ đề | Câu hỏi cần nghiên cứu |
 | --- | --- |

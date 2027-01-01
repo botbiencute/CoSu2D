@@ -1,8 +1,8 @@
-# Thiết kế game CoSu2D
+# Thiết kế game CoChanNhan2D — Cổ Chân Nhân 2D
 
 ## Tổng quan trò chơi
 
-CoSu2D là game nhập vai tu luyện cổ sư 2D đi ngang, Online ngay từ đầu. Gameplay dễ hiểu, dễ tiếp cận.
+CoChanNhan2D là game nhập vai tu luyện cổ sư 2D đi ngang, Online ngay từ đầu. Gameplay dễ hiểu, dễ tiếp cận.
 
 ## Bối cảnh thế giới
 

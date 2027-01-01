@@ -2,6 +2,8 @@
 
 Mô tả cấu trúc, ý nghĩa và cách quản lý dữ liệu lưu trữ.
 
+[ADR-005](../10-Decisions/ADR-005.md) ghi nhận quyết định dùng PostgreSQL. Công cụ và tên cơ sở dữ liệu theo môi trường vẫn là đề xuất. Chưa thiết kế bảng hoặc ERD.
+
 ## Nội dung lưu tại đây
 
 Entity Relationship Diagram (ERD), Database Schema, Data Dictionary, quan hệ giữa các bảng, ràng buộc dữ liệu, Migration, sao lưu và khôi phục dữ liệu.
