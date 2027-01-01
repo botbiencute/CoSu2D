@@ -3,7 +3,7 @@
 ## Bắt đầu tiếp quản
 
 1. Đọc [quy tắc làm việc](../AGENTS.md), [thông tin dự án](../PROJECT.md) và [tiến độ hiện tại](../PROGRESS.md).
-2. Xem phần liên quan trong [thiết kế game](../GAME_DESIGN.md). Tra [ADR-001](10-Decisions/ADR-001.md) về định hướng Online và Server Admin, [ADR-003](10-Decisions/ADR-003.md) về Game Server, [ADR-004](10-Decisions/ADR-004.md) về Server Manager hoặc [ADR-005](10-Decisions/ADR-005.md) về PostgreSQL.
+2. Xem phần liên quan trong [thiết kế game](../GAME_DESIGN.md). Tra [ADR-001](10-Decisions/ADR-001.md) về định hướng Online và Server Admin, [ADR-003](10-Decisions/ADR-003.md) về Game Server, [ADR-004](10-Decisions/ADR-004.md) về Server Manager, [ADR-005](10-Decisions/ADR-005.md) về PostgreSQL hoặc [ADR-006](10-Decisions/ADR-006-Network-Protocol.md) về giao thức mạng.
 3. Chọn nhóm bên dưới theo nhiệm vụ. Mỗi nhóm có mục lục riêng, chỉ đọc phần cần dùng.
 
 ## Tra cứu theo công việc
@@ -15,10 +15,10 @@
 | [02-Architecture](02-Architecture/README.md) | Kiến trúc tổng thể |
 | [03-GameSystems](03-GameSystems/README.md) | Kỹ thuật từng hệ thống game |
 | [04-Database](04-Database/README.md) | Cơ sở dữ liệu |
-| [05-Network](05-Network/README.md) | Mạng và giao tiếp Client–Server |
+| [05-Network](05-Network/README.md) | Chiến lược mạng Client–Server và kế hoạch đánh giá UDP |
 | [06-Security](06-Security/README.md) | Bảo mật và quyền truy cập |
 | [07-UI-UX](07-UI-UX/README.md) | Giao diện và trải nghiệm người chơi |
-| [08-Testing](08-Testing/README.md) | Kiểm thử |
+| [08-Testing](08-Testing/README.md) | Kiểm thử, đo hiệu năng mạng, benchmark và kiểm thử tải |
 | [09-Deployment](09-Deployment/README.md) | Cài đặt, phát hành và vận hành |
 | [10-Decisions](10-Decisions/README.md) | Quyết định thiết kế và kỹ thuật |
 | [11-Handover](11-Handover/README.md) | Bàn giao dự án |

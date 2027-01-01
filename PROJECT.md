@@ -24,6 +24,7 @@
 ## Định hướng Online
 
 - CoChanNhan2D là game Online ngay từ đầu, theo mô hình Client và Server.
+- Game Client và Game Server dùng TCP trong giai đoạn đầu theo [ADR-006](Docs/10-Decisions/ADR-006-Network-Protocol.md). [Kiến trúc mạng](Docs/05-Network/NetworkStrategy.md) cần cho phép bổ sung UDP sau này nếu kết quả đo, kiểm thử và phê duyệt của chủ dự án cho phép. Chưa triển khai UDP hoặc chọn framework mạng.
 - Phát triển Server Admin trước để kiểm thử nội bộ bằng nhân vật Admin. Ban đầu chỉ có một tài khoản Admin, về sau có thể cấp quyền cho thêm tài khoản kiểm thử.
 - Chỉ người được phép mới được truy cập. Mục tiêu ban đầu là chỉ máy tính chính truy cập được. Server Admin không xuất hiện trong danh sách máy chủ của người chơi thông thường.
 - Các máy chủ chính thức như Server 1 và Server 2 sẽ được phát triển và triển khai sau.

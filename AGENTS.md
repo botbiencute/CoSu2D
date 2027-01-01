@@ -34,6 +34,14 @@
 - Dùng cấu hình mẫu không chứa bí mật hoặc dữ liệu thật.
 - Trước khi đề xuất commit, kiểm tra danh sách file và nội dung thay đổi để phát hiện file nhạy cảm, kể cả file mới và file đã đưa vào vùng chờ commit.
 
+## Mạng và hiệu năng
+
+- Khi phát triển mạng, xem xét cách đo và giám sát hiệu năng theo [chiến lược mạng](Docs/05-Network/NetworkStrategy.md). Giữ chi phí CPU, bộ nhớ, lưu lượng và dung lượng log hợp lý. Kiểm tra cả chi phí thu thập số liệu.
+- Mỗi thay đổi ảnh hưởng hiệu năng mạng cần có [kế hoạch kiểm thử](Docs/08-Testing/Performance/BenchmarkPlan.md) phù hợp. Khi thay đổi kiến trúc mạng, cập nhật tài liệu đo hiệu năng và các kịch bản liên quan.
+- Chỉ kết luận về hiệu năng khi có số đo và điều kiện kiểm thử cụ thể. Tách số minh họa, cấu hình mô phỏng và ngưỡng đề xuất khỏi kết quả thực tế.
+- Không tự thay đổi giao thức mạng. Tuân thủ [ADR-006](Docs/10-Decisions/ADR-006-Network-Protocol.md) và trình chủ dự án phê duyệt trước khi thay đổi.
+- Hạn chế ghi log nội dung thông điệp. Ưu tiên số đếm, kích thước và thời lượng. Không ghi nội dung nhạy cảm, bí mật hoặc dữ liệu cá nhân.
+
 ## Quản lý tài liệu
 
 - Mỗi chức năng quan trọng phải có tài liệu tương ứng. Phát triển đến đâu, cập nhật đến đó.
