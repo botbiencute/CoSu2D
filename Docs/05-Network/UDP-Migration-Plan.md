@@ -1,6 +1,6 @@
 # Kế hoạch đánh giá bổ sung UDP
 
-Cập nhật 2027-01-01 · **Proposed** · Chưa thử nghiệm hoặc triển khai UDP.
+Cập nhật 2027-01-02 · **Proposed** · Chưa thử nghiệm hoặc triển khai UDP.
 
 [ADR-006](../10-Decisions/ADR-006-Network-Protocol.md) chọn TCP trước để giảm số kênh cần vận hành và có mốc đo nhất quán. Chỉ xem xét UDP khi có bằng chứng cho thấy thông điệp mới, độc lập đang phải chờ dữ liệu cũ. Chuyển giao thức không tự cải thiện thời gian xử lý gameplay.
 
@@ -11,7 +11,7 @@ Cập nhật 2027-01-01 · **Proposed** · Chưa thử nghiệm hoặc triển k
 3. Tối ưu TCP và logic hiện tại theo nguyên nhân. Ví dụ, kiểm tra kích thước thông điệp, tần suất gửi, thời gian chờ hàng đợi và xử lý thừa.
 4. Đo lại trên cùng bộ bài, cùng mức tải và cùng điều kiện mạng. Lấy bản TCP đã tối ưu làm đối chứng.
 5. Nếu vấn đề vẫn tái hiện và phù hợp với UDP, trình chủ dự án đề xuất thử giới hạn một nhóm thông điệp. Chỉ thử trong phạm vi được phép.
-6. So sánh A (TCP) và B (TCP kết hợp UDP) bằng cùng bộ kiểm thử. Đổi thứ tự A/B qua các lần lặp để giảm sai lệch.
+6. So sánh A (TCP) và B (TCP kết hợp UDP) bằng cùng bộ kiểm thử. Giữ nguyên định dạng MessagePack theo [ADR-008](../10-Decisions/ADR-008-Data-Serialization.md), thư viện và tùy chọn tuần tự hóa ở cả hai bản. [Đo riêng chi phí chuyển đổi dữ liệu](../08-Testing/Performance/SerializationBenchmarkPlan.md). Đổi thứ tự A/B qua các lần lặp để giảm sai lệch.
 7. Trình [báo cáo](../08-Testing/Performance/BenchmarkReportTemplate.md) cho chủ dự án, gồm lợi ích, hồi quy, chi phí vận hành và rủi ro. Nếu bằng chứng chưa đủ, tiếp tục TCP.
 8. Ghi nhận quyết định bằng ADR mới. Chỉ đưa UDP vào sử dụng sau khi chủ dự án phê duyệt.
 
@@ -26,6 +26,7 @@ Cập nhật 2027-01-01 · **Proposed** · Chưa thử nghiệm hoặc triển k
 
 ## Phạm vi thử và các điều kiện bảo vệ
 
+- **Cấu trúc thông điệp** — Giữ định nghĩa gameplay độc lập với truyền tải, hướng tới dùng chung [quy ước MessageId](MessageIdStrategy.md). Việc quy định giao thức được phép cho từng mã thuộc định hướng tương lai. [Header TCP](PacketStructure.md) theo [ADR-009](../10-Decisions/ADR-009-Packet-Structure.md) chỉ áp dụng cho TCP. UDP có thể dùng Header riêng. Chưa chọn cấu trúc Header UDP. Khi có phép thử, giữ mốc TCP theo [v1](NetworkStrategy.md) không nén, đối chiếu riêng thời gian chờ hàng đợi và xử lý. Không suy ra mất gói IP từ Pong không khớp.
 - **Có thể thử UDP** với bản cập nhật vị trí hoặc hướng di chuyển độc lập, hết giá trị khi có bản mới. Không bỏ bản mà các cập nhật sau cần làm mốc.
 - **Giữ TCP** cho đăng nhập, chuyển bản đồ, giao dịch, thay đổi vật phẩm, kết quả chiến đấu và đồng bộ lại trạng thái đầy đủ. Phân loại theo [chiến lược mạng](NetworkStrategy.md).
 - **Thứ tự và mất gói** — Dự kiến phân biệt phiên, bản đồ, đối tượng và số thứ tự. Loại dữ liệu cũ hoặc trùng. Nếu chưa nhận mốc cần thiết, yêu cầu đồng bộ lại qua TCP. Với bản độc lập bị mất, chờ bản mới thay vì gửi lại bản hết hạn. Không giả định hai kênh đến theo cùng thứ tự.

@@ -1,6 +1,8 @@
-# Mẫu báo cáo benchmark mạng
+# Mẫu báo cáo benchmark mạng và tuần tự hóa
 
 Cập nhật mẫu 2027-01-01 · **Proposed** · Mẫu trống, chưa có kết quả. Khi dùng, tạo báo cáo riêng, thay các ô trống và ghi lý do cho mục không áp dụng hoặc không đo được.
+
+[ADR-008](../../10-Decisions/ADR-008-Data-Serialization.md) quy định báo cáo hiệu năng dùng JSON. Các bảng Markdown dưới đây hướng dẫn nội dung cần ghi. Cấu trúc JSON chi tiết chưa được duyệt.
 
 ## Nhận diện lần chạy
 
@@ -12,6 +14,7 @@ Cập nhật mẫu 2027-01-01 · **Proposed** · Mẫu trống, chưa có kết 
 | Trạng thái thực hiện, lý do dừng hoặc bỏ qua | |
 | Phiên bản Client, Server, công cụ tạo tải và Git commit của từng bản | |
 | Bản đối chứng, báo cáo trước và thay đổi cần so sánh | |
+| Nếu đo tuần tự hóa, ghi bài cục bộ hoặc tích hợp, nhóm dữ liệu, phiên bản mẫu và chiều đọc hoặc ghi. Mã NET và LOAD có thể không áp dụng cho bài cục bộ. | |
 
 ## Điều kiện tái hiện
 
@@ -19,6 +22,8 @@ Cập nhật mẫu 2027-01-01 · **Proposed** · Mẫu trống, chưa có kết 
 | --- | --- | --- |
 | Phần cứng từng máy, hệ điều hành và bố trí tiến trình | | |
 | Bản build, độ phân giải, FPS giới hạn, cấu hình Server và tick | | |
+| Định dạng, thư viện, phiên bản, tùy chọn và phạm vi đo chuyển đổi dữ liệu | | |
+| Nếu đánh giá Header, ghi biến thể, kích thước Header và Payload, cách chia các lần đọc TCP và số Client | | |
 | Phiên bản Database, cấu hình không bí mật, dữ liệu thử, bộ nhớ đệm | | |
 | Mạng, công cụ, vị trí giả lập, RTT, Jitter, loss từng chiều, băng thông | | |
 | Số người chơi, hành động, bản đồ, tốc độ tăng tải, hạt giống | | |
@@ -27,7 +32,7 @@ Cập nhật mẫu 2027-01-01 · **Proposed** · Mẫu trống, chưa có kết 
 
 ## Kết quả
 
-Lặp một dòng cho từng [chỉ số 01–20](NetworkMetrics.md), từng chiều hoặc nhóm thông điệp cần tách. Tách giai đoạn trước, trong và sau sự cố. Ghi số mẫu quá hạn riêng. Với chỉ số dạng tỷ lệ, ghi cả tử và mẫu. Để “không áp dụng” ở phân vị không có ý nghĩa.
+Lặp một dòng cho từng chỉ số áp dụng về [mạng](NetworkMetrics.md), [cấu trúc thông điệp](PacketStructureBenchmarkPlan.md) hoặc [tuần tự hóa](SerializationBenchmarkPlan.md), từng chiều hoặc nhóm thông điệp cần tách. Tách tính toán lý thuyết, mô phỏng và kết quả đo thực tế. Tách giai đoạn trước, trong và sau sự cố. Ghi số mẫu quá hạn riêng. Với chỉ số dạng tỷ lệ, ghi cả tử và mẫu. Để “không áp dụng” ở phân vị không có ý nghĩa.
 
 | Chỉ số, đơn vị, nguồn và khoảng đo | Số mẫu hợp lệ / thiếu / quá hạn | Minimum | Average | P50 | P95 | P99 | Maximum | Ghi chú |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

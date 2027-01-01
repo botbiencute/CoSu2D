@@ -36,6 +36,7 @@
 
 ## Mạng và hiệu năng
 
+- Khi thêm hoặc sửa thông điệp mạng, AI và lập trình viên cùng làm theo [quy trình Message Registry](Docs/05-Network/MessageRegistry.md) và [quy tắc vòng đời MessageId](Docs/05-Network/MessageLifecycle.md).
 - Khi phát triển mạng, xem xét cách đo và giám sát hiệu năng theo [chiến lược mạng](Docs/05-Network/NetworkStrategy.md). Giữ chi phí CPU, bộ nhớ, lưu lượng và dung lượng log hợp lý. Kiểm tra cả chi phí thu thập số liệu.
 - Mỗi thay đổi ảnh hưởng hiệu năng mạng cần có [kế hoạch kiểm thử](Docs/08-Testing/Performance/BenchmarkPlan.md) phù hợp. Khi thay đổi kiến trúc mạng, cập nhật tài liệu đo hiệu năng và các kịch bản liên quan.
 - Chỉ kết luận về hiệu năng khi có số đo và điều kiện kiểm thử cụ thể. Tách số minh họa, cấu hình mô phỏng và ngưỡng đề xuất khỏi kết quả thực tế.

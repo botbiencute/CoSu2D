@@ -1,10 +1,14 @@
 # Chỉ số hiệu năng mạng và gameplay
 
-Cập nhật 2027-01-01 · **Proposed** · Chưa có dữ liệu đo. Dùng cùng [kế hoạch benchmark](BenchmarkPlan.md) và [mẫu báo cáo](BenchmarkReportTemplate.md).
+Cập nhật 2027-01-02 · **Proposed** · Chưa có dữ liệu đo. Dùng cùng [kế hoạch benchmark](BenchmarkPlan.md) và [mẫu báo cáo](BenchmarkReportTemplate.md).
 
 ## Đo đúng khoảng thời gian
 
 Đặt mã đối chiếu tạm thời cho một thao tác, yêu cầu, phản hồi và khung hình tương ứng. Ghi thời lượng bằng đồng hồ đơn điệu trên từng máy, tính theo mili giây (ms). Dùng cùng mã để ghép sự kiện dù đồng hồ hai máy khác nhau.
+
+Với lớp TCP theo [ADR-007](../../10-Decisions/ADR-007-Network-Library.md), đề xuất tách thời gian chờ gửi, ghi vào `NetworkStream`, chờ đọc, phân tách thông điệp và chờ luồng chính Unity xử lý. Ghi riêng theo từng phía. Thời gian chờ đọc có thể gồm cả lúc bên kia chưa gửi dữ liệu. Ghi xong ở một đầu chưa xác nhận đầu kia đã xử lý thông điệp.
+
+Đo riêng [chi phí đóng gói và phân tích thông điệp TCP](PacketStructureBenchmarkPlan.md) và [thời gian tuần tự hóa và giải tuần tự hóa](SerializationBenchmarkPlan.md) ở từng đầu. Khi một khoảng dưới đây đã bao gồm các khâu này, ghi rõ phạm vi để tránh cộng trùng.
 
 | Khoảng cần phân biệt | Mốc đo dự kiến | Cách diễn giải |
 | --- | --- | --- |
@@ -29,7 +33,7 @@ Cập nhật 2027-01-01 · **Proposed** · Chưa có dữ liệu đo. Dùng cùn
 
 | Chỉ số và đơn vị | Ý nghĩa, cách đo và vị trí thu thập | Cách đọc và giới hạn | Hướng xử lý khi bất thường |
 | --- | --- | --- | --- |
-| 01. Round Trip Time (RTT) — Thời gian khứ hồi (ms) | Tại Client, lấy thời điểm nhận phản hồi trừ thời điểm gửi yêu cầu thăm dò cùng mã. Ghi riêng RTT do hệ điều hành ước tính nếu có. | RTT ứng dụng tăng khi đường truyền hoặc bên phản hồi chậm. Yêu cầu quá hạn không có mẫu RTT hoàn chỉnh. | Kiểm tra số lần quá hạn, so RTT tầng truyền tải với thời gian xử lý thăm dò trên Server. |
+| 01. Round Trip Time (RTT) — Thời gian khứ hồi (ms) | Đo Ping/Pong theo [ADR-014](../../10-Decisions/ADR-014-Heartbeat.md). Tách RTT ước tính của hệ điều hành. | RTT ứng dụng gồm chờ và xử lý ở hai đầu. Mẫu quá hạn không có RTT hoàn chỉnh. | Báo P50/P95/P99, biến động RTT, số Pong không khớp và số timeout theo nguyên nhân. Không quy đổi thành tỷ lệ mất gói IP. |
 | 02. Jitter — Độ dao động độ trễ (ms) | Tại Client, lấy trị tuyệt đối của hiệu hai RTT liên tiếp cùng loại, cùng phiên, theo thứ tự gửi. Báo phân bố các hiệu này. | Giá trị cao cho thấy trễ thiếu ổn định. Đây là quy ước dao động RTT, phụ thuộc nhịp thăm dò. Bỏ cặp bị thiếu và báo số cặp bị loại. | Kiểm tra biến động hàng đợi, tranh chấp đường truyền, GC và nhịp phản hồi. |
 | 03. Packet Loss — Tỷ lệ mất gói (%) | Tại hai đầu đoạn mạng được kiểm soát, đối chiếu từng gói gửi với gói đến theo định danh. Tính 100 × số gói gửi không đến trong hạn / số gói gửi, riêng từng chiều. Dùng bộ giả lập có bộ đếm hoặc luồng thăm dò đánh số khi có thể. | Phân biệt số gói bị bộ giả lập loại với số mất trên toàn đường. Gói muộn, đảo thứ tự và mất mẫu khi thu có thể làm sai số. **Không suy ra mất gói TCP từ số thông điệp ứng dụng nhận được.** | Kiểm tra hạn chờ, chất lượng thu và vị trí rơi gói. Nếu thiếu bằng chứng cấp gói, ghi chưa đo được. |
 | 04. TCP Retransmission — Truyền lại TCP (đoạn/giây) | Tại đầu gửi Client hoặc Server, lấy mức tăng bộ đếm đoạn TCP truyền lại của kết nối chia số giây quan sát. | Tăng có thể đi kèm mất gói hoặc xác nhận đến muộn. Bộ đếm toàn máy có thể lẫn kết nối khác. Không quy đổi thẳng thành tỷ lệ mất gói. | Tách theo kết nối, đối chiếu RTT, thứ tự gói và lưu lượng cùng lúc. |

@@ -4,7 +4,7 @@ Bước 9.1.6 · Cập nhật 2027-01-01 · **Approved** — chủ dự án ch�
 
 ## Phạm vi và quyết định
 
-[Game Client và Game Server](../../PROJECT.md) sẽ giao tiếp qua TCP trong giai đoạn đầu. Tách giao thức khỏi gameplay để có thể bổ sung UDP sau này. Chưa triển khai TCP hay UDP, chưa đo hiệu năng. Quyết định này không chọn framework, thư viện hoặc giao thức giữa Server Manager và Game Server.
+[Game Client và Game Server](../../PROJECT.md) sẽ giao tiếp qua TCP trong giai đoạn đầu. Tách giao thức khỏi gameplay để có thể bổ sung UDP sau này. Chưa triển khai TCP hay UDP, chưa đo hiệu năng. Lựa chọn thư viện TCP được ghi riêng tại bước 9.1.7 trong [ADR-007](ADR-007-Network-Library.md). Giao thức giữa Server Manager và Game Server vẫn chưa được chọn.
 
 ## Các phương án đã cân nhắc
 

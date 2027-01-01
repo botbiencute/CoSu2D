@@ -3,8 +3,11 @@
 ## Bắt đầu tiếp quản
 
 1. Đọc [quy tắc làm việc](../AGENTS.md), [thông tin dự án](../PROJECT.md) và [tiến độ hiện tại](../PROGRESS.md).
-2. Xem phần liên quan trong [thiết kế game](../GAME_DESIGN.md). Tra [ADR-001](10-Decisions/ADR-001.md) về định hướng Online và Server Admin, [ADR-003](10-Decisions/ADR-003.md) về Game Server, [ADR-004](10-Decisions/ADR-004.md) về Server Manager, [ADR-005](10-Decisions/ADR-005.md) về PostgreSQL hoặc [ADR-006](10-Decisions/ADR-006-Network-Protocol.md) về giao thức mạng.
-3. Chọn nhóm bên dưới theo nhiệm vụ. Mỗi nhóm có mục lục riêng, chỉ đọc phần cần dùng.
+2. Xem phần liên quan trong [thiết kế game](../GAME_DESIGN.md). Tra [ADR-001](10-Decisions/ADR-001.md) về định hướng Online và Server Admin, [ADR-003](10-Decisions/ADR-003.md) về Game Server, [ADR-004](10-Decisions/ADR-004.md) về Server Manager và [ADR-005](10-Decisions/ADR-005.md) về PostgreSQL.
+3. Về mạng, xem [ADR-006](10-Decisions/ADR-006-Network-Protocol.md) về giao thức, [ADR-007](10-Decisions/ADR-007-Network-Library.md) về thư viện TCP, [ADR-008](10-Decisions/ADR-008-Data-Serialization.md) về MessagePack và JSON, [ADR-009](10-Decisions/ADR-009-Packet-Structure.md) về cấu trúc thông điệp TCP.
+4. Khi thêm hoặc thay đổi thông điệp, xem [ADR-010](10-Decisions/ADR-010-MessageId.md) và làm theo [Message Registry](05-Network/MessageRegistry.md).
+5. Tra [sáu quyết định về giao thức v1](05-Network/README.md) từ ADR-011 đến ADR-016 và [kế hoạch kiểm thử](08-Testing/Performance/BenchmarkPlan.md).
+6. Chọn nhóm bên dưới theo nhiệm vụ. Mỗi nhóm có mục lục riêng, chỉ đọc phần cần dùng.
 
 ## Tra cứu theo công việc
 
@@ -15,7 +18,7 @@
 | [02-Architecture](02-Architecture/README.md) | Kiến trúc tổng thể |
 | [03-GameSystems](03-GameSystems/README.md) | Kỹ thuật từng hệ thống game |
 | [04-Database](04-Database/README.md) | Cơ sở dữ liệu |
-| [05-Network](05-Network/README.md) | Chiến lược mạng Client–Server và kế hoạch đánh giá UDP |
+| [05-Network](05-Network/README.md) | Chiến lược mạng Client–Server, cấu trúc thông điệp TCP, tuần tự hóa dữ liệu và kế hoạch đánh giá UDP |
 | [06-Security](06-Security/README.md) | Bảo mật và quyền truy cập |
 | [07-UI-UX](07-UI-UX/README.md) | Giao diện và trải nghiệm người chơi |
 | [08-Testing](08-Testing/README.md) | Kiểm thử, đo hiệu năng mạng, benchmark và kiểm thử tải |
